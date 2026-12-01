@@ -451,3 +451,35 @@ Per `docs/ANALYSIS_PROTOCOL.md` Section 6.
 - **Figure 1:** box 7C now reads "SAINT-inspired permutation". The three boxes of row 7 are one line taller (+32 diagram units), and boxes 8, 9 and "Reproducibility Controls" move down by the same amount; nothing else moves. The draw.io source is deposited as `results/figures/main/Figure_1_Methodology_Workflow.drawio`, with the re-exported `Figure_1_Methodology_Workflow.pdf`.
 - **Check:** from a fresh clone, rerunning the three scripts produced PDFs byte-identical to the submitted Figures 3, 5 and 6 (see the commit's verification).
 - **Deviations / reruns:** none. No statistic was recomputed beyond the figure scripts' own reads of deposited output.
+
+## 2026-12-01 — Amendment 13: matched-age development-cohort marginals
+
+- **Protocol commit:** `71407e1` (Amendment 13, POST HOC, pushed alone before the run).
+- **Script:** `src/revision/amendment13_matched_age_marginals.py --data-file <stage-1 CSV>`, original Anaconda
+  environment, CPU. Descriptive only: no model was refitted or scored, and no AUC, calibration or Brier value was
+  computed. The Section 4.7 performance figures are untouched.
+- **Cohort:** the development cohort (68,534 records, ages 30-65, no age filter in `build_cohort`) restricted to ages
+  40-65 inclusive, matching the restriction Amendment 10 applies to both NHANES cohorts. 68,130 records retained; 404
+  dropped (0.5895%), all of them below 40.
+- **Check before anything was reported:** the recomputed original marginals reproduce
+  `revision-results/nhanes/feature_marginals.csv` to a maximum absolute difference of 1.42e-14.
+- **Result:** 0 of the 21 compared quantities moved materially, against the thresholds fixed by the amendment before
+  the run (1 percentage point for a category share; 0.1 development-cohort standard deviations for a continuous
+  feature). Largest shift: Age mean +0.0855 years, against its 0.677 threshold. Largest share shift: 0.050 percentage
+  points. No gap to NHANES narrowed meaningfully and some widened slightly: the Age gap grew from 0.742 to 0.828
+  years, the largest absolute gap change anywhere being 0.0855 in a table whose standing gaps reach 62.6 percentage
+  points (Alcohol).
+- **Outcome prevalence:** original 33,886/68,534 = 0.494441; ages 40-65 33,801/68,130 = 0.496125, a shift of
+  +0.001684. Against the NHANES primary prevalence of 0.089 this is unchanged in substance.
+- **Expectation:** held. The conclusion committed in advance therefore follows, and is recorded as such: the Table S15
+  harmonisation failure is a problem of construct and measurement rather than of age, and the age asymmetry is a
+  reporting defect rather than a source of the gaps.
+- **Weights:** none applied, per Amendment 13 (iv). The two primary cycles were pooled by row concatenation rather
+  than by the NCHS four-year MEC weighting, and the 2017-March 2020 release requires `WTMECPRP`. No NHANES figure in
+  this paper is a population estimate.
+- **Table S15 judgements:** the four-way rule is fixed by Amendment 13 (iii), with derived variables excluded from any
+  summary count. No judgement has been assigned yet and no manuscript file was changed in this run.
+- **Deviations / reruns:** the run specification names two output files; a third,
+  `revision-results/nhanes/matched_age_comparison.csv`, was written for convenience and is recorded in
+  `amendment13_summary.json` under `outputs_beyond_run_specification`. It contains no quantity that is not derivable
+  from the other two, and no analysis choice differs from the amendment. No rerun.

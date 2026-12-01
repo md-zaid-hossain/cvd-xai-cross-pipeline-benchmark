@@ -1,0 +1,57 @@
+{
+  "protocol_section": "Amendment 13 (POST HOC)",
+  "amendment_commit": "71407e1",
+  "status": "post hoc: the age restriction was chosen after the original comparison was seen",
+  "development_cohort": {
+    "n_original": 68534,
+    "n_matched_age": 68130,
+    "n_dropped": 404,
+    "share_dropped": 0.005894884291008842,
+    "age_min": 30.0,
+    "age_max": 65.0,
+    "all_dropped_below_40": true
+  },
+  "deposited_reproduction_max_abs_diff": 1.4210854715202004e-14,
+  "materiality": {
+    "category_share_pp": 0.01,
+    "continuous_sd_multiple": 0.1
+  },
+  "n_quantities_compared": 21,
+  "n_moved_materially": 0,
+  "moved_materially": [],
+  "largest_development_shift": {
+    "feature": "Age",
+    "quantity": "mean",
+    "development_shift": 0.08547651355544161
+  },
+  "max_abs_gap_change": 0.08547651355544161,
+  "outcome_prevalence": {
+    "original": {
+      "numerator": 33886,
+      "denominator": 68534,
+      "proportion": 0.4944407155572417
+    },
+    "ages_40_65": {
+      "numerator": 33801,
+      "denominator": 68130,
+      "proportion": 0.4961250550418318
+    },
+    "shift": 0.001684339484590125
+  },
+  "derived_excluded_from_counts": [
+    "PP",
+    "MAP",
+    "RiskCount"
+  ],
+  "outputs_beyond_run_specification": {
+    "files": [
+      "revision-results/nhanes/matched_age_comparison.csv"
+    ],
+    "note": "The Amendment 13 run specification names matched_age_marginals.csv and amendment13_summary.json only. The per-quantity comparison table is written as a third file for convenience; it contains no quantity not already derivable from the other two, and no analysis choice differs from the amendment."
+  },
+  "survey_weights": "not applied; see Amendment 13 (iv). No NHANES figure in this paper is a population estimate.",
+  "notes": [
+    "Descriptive only: no model refitted or scored; the Section 4.7 performance figures are untouched.",
+    "Gap = development minus NHANES primary (2013-2016); gap_change_abs < 0 means the gap narrowed."
+  ]
+}
