@@ -5,6 +5,7 @@ title: "CVD XAI multi-paradigm benchmark reproducibility package"
 version: 1.0.1
 date-released: 2026-12-02
 repository-code: "https://github.com/md-zaid-hossain/cvd-xai-cross-pipeline-benchmark"
+doi: "10.5281/zenodo.24741492"
 abstract: >-
   Executed notebooks, corrected analysis scripts, prediction arrays, model
   artifacts, figures, and tables for a 15-model cardiovascular disease status

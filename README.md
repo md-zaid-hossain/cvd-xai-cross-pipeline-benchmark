@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.22114346"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22114346-1682D4?style=flat-square"></a>
+  <a href="https://doi.org/10.5281/zenodo.24741492"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24741492-1682D4?style=flat-square"></a>
   <img alt="Release" src="https://img.shields.io/badge/release-v1.0.1-success?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-green?style=flat-square">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <strong>All-versions DOI</strong> <a href="https://doi.org/10.5281/zenodo.22114346">10.5281/zenodo.22114346</a>
+  <strong>v1.0.1 DOI</strong> <a href="https://doi.org/10.5281/zenodo.24741492">10.5281/zenodo.24741492</a>
   &nbsp;·&nbsp;
   <strong>v1.0.0 DOI</strong> <a href="https://doi.org/10.5281/zenodo.22114347">10.5281/zenodo.22114347</a>
 </p>
@@ -495,7 +495,7 @@ If you use this repository, please cite the archived release.
 
 **APA**
 
-> Hossain, M. Z., Islam, M. S., Ratul, S. H., Ullah, S. M. A., & Rahman, M. A. (2026). *CVD XAI multi-paradigm benchmark reproducibility package* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22114346
+> Hossain, M. Z., Islam, M. S., Ratul, S. H., Ullah, S. M. A., & Rahman, M. A. (2026). *CVD XAI multi-paradigm benchmark reproducibility package* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24741492
 
 **BibTeX**
 
@@ -512,14 +512,14 @@ If you use this repository, please cite the archived release.
   version   = {1.0.1},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.22114346},
-  url       = {https://doi.org/10.5281/zenodo.22114346}
+  doi       = {10.5281/zenodo.24741492},
+  url       = {https://doi.org/10.5281/zenodo.24741492}
 }
 ```
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
-The **all-versions DOI** (`10.5281/zenodo.22114346`) cites the project across releases and always resolves to the latest one. Each release also has its own version DOI, shown on its Zenodo record; v1.0.0's is `10.5281/zenodo.22114347`. A release's own version DOI is minted when that release is published, which is why it is not quoted in the files inside the archive.
+Cite the version DOI of the release you used: `10.5281/zenodo.24741492` for v1.0.1, `10.5281/zenodo.22114347` for v1.0.0. A release's version DOI is minted when that release is published, so it is not quoted inside that release's own archive; it is added here afterwards.
 
 **Dataset.** Please also cite the source data: Ulianova, S. (2019). *Cardiovascular disease dataset* [Data set]. Kaggle.
 
