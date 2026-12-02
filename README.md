@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.22114346"><img alt="DOI" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22114346-1682D4?style=flat-square"></a>
-  <img alt="Release" src="https://img.shields.io/badge/release-v1.0.0-success?style=flat-square">
+  <img alt="Release" src="https://img.shields.io/badge/release-v1.0.1-success?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="License" src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-green?style=flat-square">
   <img alt="Validation" src="https://img.shields.io/badge/release%20validation-PASS-brightgreen?style=flat-square">
@@ -15,9 +15,9 @@
 </p>
 
 <p align="center">
-  <strong>Version DOI</strong> <a href="https://doi.org/10.5281/zenodo.22114347">10.5281/zenodo.22114347</a>
-  &nbsp;·&nbsp;
   <strong>All-versions DOI</strong> <a href="https://doi.org/10.5281/zenodo.22114346">10.5281/zenodo.22114346</a>
+  &nbsp;·&nbsp;
+  <strong>v1.0.0 DOI</strong> <a href="https://doi.org/10.5281/zenodo.22114347">10.5281/zenodo.22114347</a>
 </p>
 
 ---
@@ -495,7 +495,7 @@ If you use this repository, please cite the archived release.
 
 **APA**
 
-> Hossain, M. Z., Islam, M. S., Ratul, S. H., Ullah, S. M. A., & Rahman, M. A. (2026). *CVD XAI multi-paradigm benchmark reproducibility package* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22114347
+> Hossain, M. Z., Islam, M. S., Ratul, S. H., Ullah, S. M. A., & Rahman, M. A. (2026). *CVD XAI multi-paradigm benchmark reproducibility package* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22114346
 
 **BibTeX**
 
@@ -509,17 +509,17 @@ If you use this repository, please cite the archived release.
   title     = {{CVD XAI Cross-Pipeline Benchmark: A Reproducibility
                 Package for Multi-Paradigm Cardiovascular Disease
                 Status Classification}},
-  version   = {1.0.0},
+  version   = {1.0.1},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.22114347},
-  url       = {https://doi.org/10.5281/zenodo.22114347}
+  doi       = {10.5281/zenodo.22114346},
+  url       = {https://doi.org/10.5281/zenodo.22114346}
 }
 ```
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
-Use the **version DOI** (`10.5281/zenodo.22114347`) to cite this exact release, or the **all-versions DOI** (`10.5281/zenodo.22114346`) to cite the project across all future releases.
+The **all-versions DOI** (`10.5281/zenodo.22114346`) cites the project across releases and always resolves to the latest one. Each release also has its own version DOI, shown on its Zenodo record; v1.0.0's is `10.5281/zenodo.22114347`. A release's own version DOI is minted when that release is published, which is why it is not quoted in the files inside the archive.
 
 **Dataset.** Please also cite the source data: Ulianova, S. (2019). *Cardiovascular disease dataset* [Data set]. Kaggle.
 
@@ -559,5 +559,5 @@ Before comparing a rerun against any value reported here:
 ---
 
 <p align="center">
-  <sub><strong>Release v1.0.0</strong> · 26 August 2026 · <a href="CHANGELOG.md">Changelog</a> · <a href="docs/RELEASE_CHECKLIST.md">Release checklist</a></sub>
+  <sub><strong>Release v1.0.1</strong> · 2 December 2026 · <a href="CHANGELOG.md">Changelog</a> · <a href="docs/RELEASE_CHECKLIST.md">Release checklist</a></sub>
 </p>

@@ -29,3 +29,22 @@
 ## Suggested manuscript statement
 
 > The executed notebooks, corrected analysis scripts, model predictions, statistical outputs, figures, and supplementary reproducibility materials are available at GitHub: [GITHUB URL] and archived in Zenodo: https://doi.org/[ZENODO DOI]. The source cardiovascular disease dataset is available separately from Kaggle under the source provider's terms.
+
+---
+
+## v1.0.1 (2026-12-02)
+
+The repository already exists, so only the release steps apply.
+
+- [ ] Working tree clean and `origin/main` up to date.
+- [ ] `python tools/generate_manifest.py` then `python tools/verify_release.py` both pass.
+- [ ] Clone the commit into an empty folder with `core.autocrlf=false`, confirm zero CRLF files, and run
+      `tools/verify_release.py` there too.
+- [ ] Tag `v1.0.1`, title `CVD XAI benchmark reproducibility package v1.0.1`.
+- [ ] **Create the GitHub release**, not just the tag: the Zenodo webhook fires on the `release` event, so a bare
+      tag mints no DOI.
+- [ ] Check creator order, title, description, keywords, access and licence on the Zenodo draft, then publish.
+- [ ] **Download the published archive and verify it against `provenance/SHA256SUMS.txt`.** The v1.0.0 release was
+      missing thirteen listed files and nobody noticed for three months.
+- [ ] Copy the new version DOI into the manuscript (six places), the supplementary material, the data and code
+      availability statements and the GitHub About panel.
